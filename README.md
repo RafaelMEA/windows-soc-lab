@@ -2,7 +2,7 @@
 
 A small home SOC (Security Operations Center) lab built with free tools. I generate failed logins and an account lockout on a Windows virtual machine, then find the evidence in the Windows Security log, the same way a SOC analyst would.
 
-**Status: in progress.** Setup and logging are done. Attack simulation and log analysis are next.
+**Status: core lab complete.** Setup, logging, attack simulation, detection, and an incident report are done. Next: forwarding logs to a free SIEM (Wazuh).
 
 ## Goal
 
@@ -30,16 +30,20 @@ Activity  ->  Logs  ->  Collection  ->  Detection  ->  Investigation  ->  Report
 - [x] Enable CPU virtualization in BIOS
 - [x] Install VirtualBox and create a Windows 10 VM
 - [x] Turn on security auditing with `auditpol`
-- [ ] Create a test account and set an account lockout policy
-- [ ] Generate failed logins on purpose
-- [ ] Find events 4625 and 4740 in Event Viewer
-- [ ] Write an incident report
+- [x] Create a test account and set an account lockout policy
+- [x] Generate failed logins on purpose
+- [x] Find events 4625 and 4740 in Event Viewer
+- [x] Write an incident report
 - [ ] Optional: forward logs to a free SIEM (Wazuh)
 
 ## Pages
 
 1. [Setup: VirtualBox and the Windows VM](01-setup.md)
 2. [Logging: turning on audit policy](02-logging-and-audit.md)
+3. [Test account and account lockout policy](03-lockout-policy.md)
+4. [Simulating a brute-force attack](04-attack-simulation.md)
+5. [Detection: finding the evidence in Event Viewer](05-detection.md)
+6. [Incident report](incident-report.md)
 
 ## Windows events used in this lab
 
